@@ -1,0 +1,11 @@
+[Unit]
+Description=Servicio de estado del proyecto
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/bin/sh -c 'while true; do date > /srv/estado/heartbeat.log; sleep 60; done'
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

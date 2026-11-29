@@ -1,0 +1,1 @@
+UUID=0a717241-54a5-4d18-a10a-0b795ac2fdc8 /srv/respaldos ext4 defaults,nodev,nosuid,noexec 0 2
