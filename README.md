@@ -555,9 +555,3 @@ La aplicación de medidas de endurecimiento SSH y firewall.
 La evaluación de Lynis mostró una mejora del índice de hardening de 59 a 67, con 261 pruebas realizadas y 38 sugerencias pendientes en la auditoría final.
 
 Este documento recoge la configuración, las evidencias y las comprobaciones realizadas en el servidor srv-aguirre.
-
-
-### Cómo dejarlo idéntico en GitHub y en tu VM
-1. Haz clic en el botón **copiar** de la esquina superior derecha del bloque Markdown de arriba.
-2. Abre `[https://github.com/Julio3215/so-aguirre/edit/main/README.md](https://github.com/Julio3215/so-aguirre/edit/main/README.md)`, selecciona todo (`Ctrl + A`), pégalo y pulsa **Commit changes...**.
-3. En tu terminal SSH (`vboxuser@srv-aguirre:~/so-aguirre$`), ejecuta `git pull origin main` para sincronizar el archivo en tu servidor.
